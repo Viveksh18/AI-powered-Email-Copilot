@@ -1,0 +1,12 @@
+.app {
+  position: relative;
+  z-index: 1;
+  min-height: 100vh;
+}
+
+/* All pages content */
+.page {
+  position: relative;
+  z-index: 2;
+  padding-top: 80px; /* space for navbar */
+}

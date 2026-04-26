@@ -1,0 +1,101 @@
+.animated-bg {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    background: linear-gradient(135deg, #050505, #0f172a, #020617);
+    overflow: hidden;
+}
+
+/* Floating Icons */
+.bg-icon {
+    position: absolute;
+    color: rgba(255, 255, 255, 0.05);
+    animation: float 12s infinite ease-in-out;
+}
+
+.icon1 {
+    top: 8%;
+    left: 8%;
+    font-size: 35px;
+}
+
+.icon2 {
+    top: 15%;
+    right: 12%;
+    font-size: 45px;
+    animation-delay: 2s;
+}
+
+.icon3 {
+    bottom: 12%;
+    left: 18%;
+    font-size: 40px;
+    animation-delay: 4s;
+}
+
+.icon4 {
+    bottom: 20%;
+    right: 10%;
+    font-size: 30px;
+    animation-delay: 6s;
+}
+
+.icon5 {
+    top: 45%;
+    left: 48%;
+    font-size: 55px;
+    animation-delay: 8s;
+}
+
+.icon6 {
+    top: 30%;
+    left: 5%;
+    font-size: 28px;
+    animation-delay: 1s;
+}
+
+.icon7 {
+    top: 70%;
+    left: 40%;
+    font-size: 38px;
+    animation-delay: 3s;
+}
+
+.icon8 {
+    top: 60%;
+    right: 5%;
+    font-size: 42px;
+    animation-delay: 5s;
+}
+
+.icon9 {
+    top: 25%;
+    left: 55%;
+    font-size: 32px;
+    animation-delay: 7s;
+}
+
+.icon10 {
+    bottom: 8%;
+    right: 30%;
+    font-size: 36px;
+    animation-delay: 9s;
+}
+
+/* Floating Animation */
+@keyframes float {
+    0% {
+        transform: translateY(0px) rotate(0deg);
+    }
+
+    50% {
+        transform: translateY(-30px) rotate(6deg);
+    }
+
+    100% {
+        transform: translateY(0px) rotate(0deg);
+    }
+}

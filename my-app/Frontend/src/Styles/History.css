@@ -1,0 +1,279 @@
+/* ── History.css ─────────────────────────────────────────── */
+
+.history-wrapper {
+  padding: 1.5rem;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* ── Toolbar ─────────────────────────────────────────────── */
+.history-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+  margin-top: 50px;
+}
+
+.history-search {
+  flex: 1;
+  min-width: 200px;
+  padding: 8px 14px;
+  font-size: 13px;
+  border: 1px solid #dde3f0;
+  border-radius: 8px;
+  background: #fff;
+  color: #1a1a2e;
+  outline: none;
+  transition: border-color 0.2s;
+}
+.history-search:focus { border-color: #1A73E8; }
+
+.history-select {
+  padding: 8px 12px;
+  font-size: 13px;
+  border: 1px solid #dde3f0;
+  border-radius: 8px;
+  background: #fff;
+  color: #1a1a2e;
+  cursor: pointer;
+  outline: none;
+}
+.history-select:focus { border-color: #1A73E8; }
+
+.history-count {
+  margin-left: auto;
+  font-size: 12px;
+  color: #888;
+  white-space: nowrap;
+}
+
+/* ── Table container ─────────────────────────────────────── */
+.history-table-wrap {
+  border: 1px solid #e4e9f5;
+  border-radius: 12px;
+  overflow: hidden;
+  overflow-x: auto;
+}
+
+.history-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 820px;
+}
+
+.history-table thead tr {
+  background: #f4f7fe;
+}
+
+.history-table th {
+  padding: 12px 14px;
+  font-size: 11px;
+  font-weight: 600;
+  color: #5f6b8a;
+  text-align: left;
+  border-bottom: 1px solid #e4e9f5;
+  white-space: nowrap;
+  user-select: none;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  background-color: #b8daf1;
+}
+.history-table th:hover { color: #1A73E8; }
+
+.history-table td {
+  padding: 11px 14px;
+  font-size: 13px;
+  color: #2c3354;
+  border-bottom: 1px solid #f0f3fb;
+  background: #f4f7fe;
+  vertical-align: middle;
+}
+
+.history-table tr:last-child td { border-bottom: none; }
+
+.row-even  { background: #ffffff; }
+.row-odd   { background: #f9fbff; }
+.row-unread td { font-weight: 600; }
+.history-table tbody tr:hover td { background: #eef3fd; transition: background 0.15s; }
+
+.cell-sn      { color: #aab0c6; font-size: 12px; text-align: center; width: 52px; }
+.cell-time    { color: #8a93b2; font-size: 12px; }
+.cell-subject {
+  max-width: 260px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  position: relative;
+}
+
+/* Blue dot for unread emails */
+.unread-dot {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #1A73E8;
+  margin-right: 7px;
+  vertical-align: middle;
+  flex-shrink: 0;
+}
+
+.history-empty {
+  text-align: center;
+  padding: 2.5rem;
+  color: #aab0c6;
+  font-size: 13px;
+}
+
+/* ── Mail Type badges ────────────────────────────────────── */
+.badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 99px;
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+  text-transform: capitalize;
+}
+
+/* Reply-type labels (greens / blues) */
+.badge-work        { background: #E6F1FB; color: #0C447C; }
+.badge-personal    { background: #EAF3DE; color: #27500A; }
+.badge-finance     { background: #E1F5EE; color: #085041; }
+.badge-security    { background: #FBEAF0; color: #72243E; }
+.badge-education   { background: #EAF3DE; color: #3B6D11; }
+.badge-government  { background: #E6F1FB; color: #185FA5; }
+.badge-job         { background: #E1F5EE; color: #0F6E56; }
+.badge-travel      { background: #FAEEDA; color: #633806; }
+.badge-health      { background: #FCEBEB; color: #791F1F; }
+
+/* Ignored-type labels (muted/red/gray) */
+.badge-spam          { background: #FCEBEB; color: #A32D2D; }
+.badge-promotions    { background: #FAEEDA; color: #854F0B; }
+.badge-social        { background: #EEEDFE; color: #3C3489; }
+.badge-subscriptions { background: #F1EFE8; color: #444441; }
+.badge-updates       { background: #E6F1FB; color: #5F6B8A; }
+
+/* ── Action badges ───────────────────────────────────────── */
+.action-delivered   { background: #EAF3DE; color: #27500A; }   /* green  */
+.action-undelivered { background: #FAEEDA; color: #633806; }   /* amber  */
+.action-deleted     { background: #FCEBEB; color: #A32D2D; }   /* red    */
+
+/* ── Buttons ─────────────────────────────────────────────── */
+.btn-read {
+  padding: 5px 12px;
+  font-size: 12px;
+  font-weight: 500;
+  border: 1px solid #b5d4f4;
+  border-radius: 7px;
+  background: transparent;
+  color: #1A73E8;
+  cursor: pointer;
+  transition: background 0.15s;
+  white-space: nowrap;
+}
+.btn-read:hover { background: #E6F1FB; }
+
+/* Already-read state */
+.btn-read-done {
+  border-color: #c0ddb0;
+  color: #3B6D11;
+  cursor: default;
+}
+.btn-read-done:hover { background: #EAF3DE; }
+
+.btn-delete {
+  padding: 5px 12px;
+  font-size: 12px;
+  font-weight: 500;
+  border: 1px solid #f7c1c1;
+  border-radius: 7px;
+  background: transparent;
+  color: #D93025;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+.btn-delete:hover { background: #FCEBEB; }
+
+/* N/A placeholder for ignored emails */
+.btn-na {
+  font-size: 12px;
+  color: #aab0c6;
+  padding: 5px 8px;
+  display: inline-block;
+}
+
+/* ── Modal ───────────────────────────────────────────────── */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.35);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modal-box {
+  background: #fff;
+  border-radius: 14px;
+  padding: 1.75rem;
+  max-width: 480px;
+  width: 92%;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12);
+}
+
+.modal-subject {
+  font-size: 15px;
+  font-weight: 600;
+  color: #1a1a2e;
+  margin-bottom: 14px;
+  line-height: 1.4;
+}
+
+.modal-meta {
+  margin-bottom: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.modal-meta-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+}
+.modal-meta-row span:first-child {
+  min-width: 56px;
+  color: #aab0c6;
+  font-weight: 500;
+}
+.modal-meta-row span:last-child { color: #2c3354; }
+
+.modal-body {
+  font-size: 13px;
+  color: #5f6b8a;
+  line-height: 1.65;
+  border-top: 1px solid #f0f3fb;
+  padding-top: 14px;
+  margin-bottom: 14px;
+}
+
+.modal-footer {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.btn-close {
+  padding: 7px 18px;
+  font-size: 13px;
+  border: 1px solid #dde3f0;
+  border-radius: 8px;
+  background: transparent;
+  color: #2c3354;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+.btn-close:hover { background: #f4f7fe; }
